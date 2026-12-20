@@ -16,7 +16,7 @@ defmodule InstructorLite.Adapters.ChatCompletionsCompatible do
   ```
   InstructorLite.instruct(%{
       messages: [%{role: "user", content: "John is 25yo"}],
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       service_tier: "default"
     },
     response_model: %{name: :string, age: :integer},
@@ -31,7 +31,7 @@ defmodule InstructorLite.Adapters.ChatCompletionsCompatible do
   """
   @behaviour InstructorLite.Adapter
 
-  @default_model "gpt-4o-mini"
+  @default_model "gpt-6-luna"
 
   @send_request_schema NimbleOptions.new!(
                          api_key: [
