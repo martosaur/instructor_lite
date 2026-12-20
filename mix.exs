@@ -1,7 +1,7 @@
 defmodule InstructorLite.MixProject do
   use Mix.Project
 
-  @version "1.3.0"
+  @version "1.4.0"
   @source_url "https://github.com/martosaur/instructor_lite"
 
   def project do
