@@ -17,7 +17,7 @@ defmodule InstructorLite.Adapters.ResponsesCompatible do
   ```
   InstructorLite.instruct(%{
       input: [%{role: "user", content: "John is 25yo"}],
-      model: "gpt-5.6-luna",
+      model: "gpt-6-luna",
       service_tier: "default"
     },
     response_model: %{name: :string, age: :integer},
@@ -32,7 +32,7 @@ defmodule InstructorLite.Adapters.ResponsesCompatible do
   """
   @behaviour InstructorLite.Adapter
 
-  @default_model "gpt-4o-mini"
+  @default_model "gpt-6-luna"
 
   @send_request_schema NimbleOptions.new!(
                          api_key: [
