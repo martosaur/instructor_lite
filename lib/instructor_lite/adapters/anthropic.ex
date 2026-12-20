@@ -29,7 +29,7 @@ defmodule InstructorLite.Adapters.Anthropic do
   """
   @behaviour InstructorLite.Adapter
 
-  @default_model "claude-haiku-4-5"
+  @default_model "claude-haiku-5-5"
   @default_max_tokens 1024
 
   @send_request_schema NimbleOptions.new!(
