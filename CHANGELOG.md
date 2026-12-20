@@ -3,6 +3,7 @@
 ## Unreleased
 
   * Change `InstructorLite.Adapters.Anthropic` default model to `claude-haiku-5-5`
+  * Change `InstructorLite.Adapters.ChatCompletionsCompatible` default model to `gpt-6-luna`
 
 ## v1.3.0
 
