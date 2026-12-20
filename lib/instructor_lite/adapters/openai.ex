@@ -16,7 +16,7 @@ defmodule InstructorLite.Adapters.OpenAI do
   ```
   InstructorLite.instruct(%{
       input: [%{role: "user", content: "John is 25yo"}],
-      model: "gpt-4o-mini",
+      model: "gpt-6-luna",
       service_tier: "default"
     },
     response_model: %{name: :string, age: :integer},

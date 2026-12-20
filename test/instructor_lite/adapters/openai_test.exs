@@ -21,7 +21,7 @@ defmodule InstructorLite.Adapters.OpenAITest do
                Additional notes on the schema:
                Explanation
                """,
-               model: "gpt-4o-mini",
+               model: "gpt-6-luna",
                text: %{
                  format: %{
                    name: "schema",
