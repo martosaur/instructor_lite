@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+  * Change `InstructorLite.Adapters.Anthropic` default model to `claude-haiku-5-5`
+
 ## v1.3.0
 
   * Add `InstructorLite.Adapters.ResponsesCompatible` adapter. `OpenAI`

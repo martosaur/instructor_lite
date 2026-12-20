@@ -14,7 +14,7 @@ defmodule InstructorLite.Adapters.AnthropicTest do
 
       assert Anthropic.initial_prompt(params, json_schema: :json_schema, notes: "Explanation") ==
                %{
-                 model: "claude-haiku-4-5",
+                 model: "claude-haiku-5-5",
                  max_tokens: 1024,
                  system: """
                  You're called by an Elixir application through the InstructorLite library. \
